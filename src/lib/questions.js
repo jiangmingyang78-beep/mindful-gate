@@ -65,6 +65,9 @@ const ROTATING = [
   { id: "how-long", kind: "text", text: "If you continue, how long will you actually stay, and what will you do after?" },
   { id: "tomorrow", kind: "text", text: "Will this matter to you tomorrow? Why or why not?" },
   { id: "future-self", kind: "text", text: "What would your future self thank you for doing right now?" },
+  { id: "visit-goal", kind: "text", text: "What's one thing you want to find on {site}?" },
+  { id: "good-break", kind: "text", text: "What would make this a good break for you?" },
+  { id: "closing-cue", kind: "text", text: "How will you know when it's time to close this tab?" },
 ];
 
 // The questions for one visit: the three core ones plus one rotating question.
