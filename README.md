@@ -15,9 +15,9 @@ Most of the time, you'll close the tab yourself.
 ![No tracking](https://img.shields.io/badge/data-stays%20on%20your%20device-6a6a7c)
 ![License: MIT](https://img.shields.io/badge/license-MIT-6a6a7c)
 
-### [⬇️ Download Mindful Gate (.zip)](https://github.com/kodercrish/mindful-gate/archive/refs/heads/main.zip)
+### [⬇️ Download Mindful Gate (.zip)](https://github.com/kodercrish/mindful-gate/releases/latest/download/mindful-gate.zip)
 
-Free, open source, no account, no servers. [Installation guide ↓](#-installation)
+Free, open source, no account, no servers. [Installation guide ↓](#-installation) · [All releases](https://github.com/kodercrish/mindful-gate/releases)
 
 </div>
 
@@ -58,12 +58,12 @@ Mindful Gate isn't on the Chrome Web Store (yet), so you install it in **Develop
 
 ### 1. Download and unzip
 
-1. Click **[⬇️ Download Mindful Gate (.zip)]([https://github.com/kodercrish/mindful-gate/archive/refs/heads/main.zip](https://github.com/kodercrish/mindful-gate/releases/latest/download/mindful-gate.zip))**.
+1. Click **[⬇️ Download Mindful Gate (.zip)](https://github.com/kodercrish/mindful-gate/releases/latest/download/mindful-gate.zip)**. This always gets the latest release.
 2. Unzip it:
    - **Windows:** right-click the file → **Extract All…** → **Extract**
    - **macOS:** double-click the file
-   - **Linux:** `unzip mindful-gate-main.zip`
-3. **Move the unzipped `mindful-gate-main` folder somewhere permanent**, such as your `Documents` folder.
+   - **Linux:** `unzip mindful-gate.zip`
+3. **Move the unzipped `mindful-gate` folder somewhere permanent**, such as your `Documents` folder.
 
 > ⚠️ The browser loads the extension *from this folder* every time it starts. If you delete or move the folder later, the extension stops working.
 
@@ -75,7 +75,7 @@ Mindful Gate isn't on the Chrome Web Store (yet), so you install it in **Develop
 1. Open a new tab and go to **`chrome://extensions`**
 2. Turn on **Developer mode** (toggle in the top-right corner).
 3. Click **Load unpacked** (top-left).
-4. Select the unzipped **`mindful-gate-main`** folder, the one that directly contains `manifest.json`.
+4. Select the unzipped **`mindful-gate`** folder, the one that directly contains `manifest.json`.
 5. Mindful Gate appears in the list. 🎉
 
 </details>
@@ -86,7 +86,7 @@ Mindful Gate isn't on the Chrome Web Store (yet), so you install it in **Develop
 1. Open a new tab and go to **`brave://extensions`**
 2. Turn on **Developer mode** (toggle in the top-right corner).
 3. Click **Load unpacked**.
-4. Select the unzipped **`mindful-gate-main`** folder, the one that directly contains `manifest.json`.
+4. Select the unzipped **`mindful-gate`** folder, the one that directly contains `manifest.json`.
 5. Mindful Gate appears in the list. 🎉
 
 </details>
@@ -111,7 +111,7 @@ Firefox and Safari are **not** supported.
 
 ## 🔄 Updating
 
-1. Download the latest zip again.
+1. Download the [latest zip](https://github.com/kodercrish/mindful-gate/releases/latest/download/mindful-gate.zip) again. Check [Releases](https://github.com/kodercrish/mindful-gate/releases) to see what's new.
 2. Replace the files **inside your existing folder** with the new ones, keeping the same folder name and location.
 3. Go to `chrome://extensions` (or `brave://extensions`) and click the **↻ reload** icon on Mindful Gate.
 
