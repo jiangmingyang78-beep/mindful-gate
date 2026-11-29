@@ -58,7 +58,7 @@ Mindful Gate isn't on the Chrome Web Store (yet), so you install it in **Develop
 
 ### 1. Download and unzip
 
-1. Click **[⬇️ Download Mindful Gate (.zip)](https://github.com/kodercrish/mindful-gate/archive/refs/heads/main.zip)**.
+1. Click **[⬇️ Download Mindful Gate (.zip)]([https://github.com/kodercrish/mindful-gate/archive/refs/heads/main.zip](https://github.com/kodercrish/mindful-gate/releases/latest/download/mindful-gate.zip))**.
 2. Unzip it:
    - **Windows:** right-click the file → **Extract All…** → **Extract**
    - **macOS:** double-click the file
