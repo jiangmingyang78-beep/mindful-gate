@@ -1,0 +1,15 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Packaged builds — never commit these (a .pem is a private signing key!)
+*.zip
+*.crx
+*.pem
+
+# In case tooling is added later
+node_modules/

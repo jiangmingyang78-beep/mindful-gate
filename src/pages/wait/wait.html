@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hold on…</title>
+  <link rel="stylesheet" href="../../styles/common.css">
+  <link rel="stylesheet" href="wait.css">
+</head>
+<body>
+  <main class="card wait">
+    <p class="eyebrow">Mindful Gate</p>
+    <h1 id="title">Pause.</h1>
+    <p id="subtitle" class="muted">You were about to open</p>
+    <p id="target" class="target"></p>
+
+    <div id="timer" class="timer" aria-live="off">–:––</div>
+    <p id="status" class="status" aria-live="polite"></p>
+    <p id="info" class="muted small"></p>
+
+    <div id="mirror" class="mirror" hidden></div>
+    <section id="reflection" class="reflection" aria-live="polite" hidden></section>
+
+    <p id="hint" class="hint" aria-live="polite"></p>
+    <div class="actions">
+      <button id="leave" type="button">Never mind, close this tab</button>
+      <button id="continue" type="button" hidden>Continue</button>
+    </div>
+  </main>
+
+  <script type="module" src="wait.js"></script>
+</body>
+</html>

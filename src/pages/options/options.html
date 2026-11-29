@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mindful Gate · Settings</title>
+  <link rel="stylesheet" href="../../styles/common.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Mindful Gate</h1>
+      <p class="muted">Listed sites make you wait before they open. Making the rules looser takes time too.</p>
+    </header>
+
+    <section class="card rules">
+      <h2>How changes work</h2>
+      <div class="rules-grid">
+        <div>
+          <p class="rule-title ok">⚡ Apply right away (stricter)</p>
+          <ul>
+            <li>Adding a site</li>
+            <li>Longer wait</li>
+            <li>Shorter unlock</li>
+            <li>Longer change delay</li>
+            <li>Turning reflection questions on</li>
+            <li>Cancelling a pending change</li>
+          </ul>
+        </div>
+        <div>
+          <p class="rule-title warn">⏳ Wait <span id="rules-delay">24 hours</span> (looser)</p>
+          <ul>
+            <li>Removing a site</li>
+            <li>Shorter wait</li>
+            <li>Longer unlock</li>
+            <li>Shorter change delay</li>
+            <li>Turning reflection questions off</li>
+          </ul>
+        </div>
+      </div>
+      <p id="mode-note" class="mode-note" hidden></p>
+    </section>
+
+    <section class="card">
+      <h2>Add a site</h2>
+      <form id="add-form" class="add-form">
+        <label class="grow">Site
+          <input id="add-domain" placeholder="youtube.com" required autocomplete="off">
+        </label>
+        <label>Wait (min)
+          <input id="add-wait" class="num" type="number" min="1" max="240" step="1" value="10" required>
+        </label>
+        <label>Unlock for (min)
+          <input id="add-unlock" class="num" type="number" min="1" max="1440" step="1" value="30" required>
+        </label>
+        <button type="submit" class="primary">Add</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Your sites</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Site</th><th>Wait</th><th>Unlock for</th><th></th></tr>
+          </thead>
+          <tbody id="sites"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Change delay</h2>
+      <p class="muted">How long looser changes wait before they apply. Currently <strong id="delay-current"></strong>.</p>
+      <form id="delay-form" class="add-form">
+        <label>Hours
+          <input id="delay-hours" class="num" type="number" min="0" max="168" step="0.25" required>
+        </label>
+        <button type="submit">Save</button>
+      </form>
+      <div id="delay-pending"></div>
+    </section>
+
+    <section class="card">
+      <h2>Reflection questions</h2>
+      <label class="toggle">
+        <input type="checkbox" id="ask-questions">
+        <span>Ask reflection questions on the wait page</span>
+      </label>
+      <p class="muted small">
+        Questions like "Why are you opening this?" and "Have you finished what you decided to do today?".
+        You have to answer them before you can continue. Turning them off is a looser change.
+      </p>
+      <div id="questions-pending"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Recent reflections</h2>
+        <button id="clear-history" type="button" class="danger">Clear history</button>
+      </div>
+      <p id="today-summary" class="muted"></p>
+      <ul id="history" class="history-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Pending changes</h2>
+      <ul id="pending" class="pending-list"></ul>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>
