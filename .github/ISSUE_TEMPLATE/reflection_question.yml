@@ -1,0 +1,49 @@
+name: 💬 Suggest a reflection question
+description: Propose a question for the wait page
+title: "[Question]: "
+labels: ["reflection-question", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The wait page asks a few questions to help you pause before opening a distracting site.
+        Good questions are **short, kind, and point toward an action**. For example:
+        - *"What could you do in the next 10 minutes instead?"*
+        - *"Will this matter to you tomorrow? Why or why not?"*
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: You can use `{site}` for the site's name, e.g. "Why are you opening {site} right now?"
+      placeholder: What small win could you get in the next 15 minutes?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Answer type
+      options:
+        - Free text
+        - Multiple choice
+    validations:
+      required: true
+
+  - type: textarea
+    id: choices
+    attributes:
+      label: Choices and follow-ups (for multiple choice)
+      description: List the options, plus any follow-up question an option should lead to.
+      placeholder: |
+        - Low energy → "What would recharge you more than {site}?"
+        - Fine
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does this question help?
+      description: What thought or feeling should it trigger?
+      placeholder: It turns the urge into a tiny, achievable alternative.
+    validations:
+      required: true

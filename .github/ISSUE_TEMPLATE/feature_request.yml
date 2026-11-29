@@ -1,0 +1,48 @@
+name: 💡 Feature request
+description: Suggest an idea or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! 💜
+        Mindful Gate's philosophy is **friction, not force**: it nudges and reflects rather than blocks or punishes. Ideas that fit that spirit are the most likely to be added.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation or frustration behind the idea.
+      placeholder: I only want YouTube gated during work hours, not in the evening.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Your idea
+      description: How would you like it to work?
+      placeholder: A per-site schedule, e.g. "only apply the wait Mon–Fri 9:00–18:00".
+    validations:
+      required: true
+
+  - type: textarea
+    id: strictness
+    attributes:
+      label: Stricter or looser? (if it's a setting)
+      description: |
+        Settings that make things *looser* only apply after the change delay. Which direction of your setting would count as stricter?
+      placeholder: Shrinking the schedule window would be looser; extending it would be stricter.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered (optional)
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to help build this

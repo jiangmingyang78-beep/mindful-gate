@@ -1,0 +1,96 @@
+name: 🐛 Bug report
+description: Something isn't working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! 🙏
+        Found a **security** problem? Please don't report it here. Use the [private reporting form](https://github.com/kodercrish/mindful-gate/security/advisories/new) instead.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: When I switch tabs, the countdown keeps running instead of pausing.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: The countdown should pause until I come back to the tab.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add youtube.com with a 1-minute wait
+        2. Open youtube.com
+        3. Switch to another tab for 20 seconds
+        4. Come back: the timer has gone down
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Brave
+        - Edge
+        - Other Chromium-based browser
+    validations:
+      required: true
+
+  - type: input
+    id: browser-version
+    attributes:
+      label: Browser version
+      description: Find it at `chrome://version` (or `brave://version`).
+      placeholder: "131.0.6778.86"
+
+  - type: input
+    id: extension-version
+    attributes:
+      label: Mindful Gate version
+      description: Shown on the extension's card at `chrome://extensions`.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - ChromeOS
+        - Other
+
+  - type: textarea
+    id: errors
+    attributes:
+      label: Errors or screenshots (optional)
+      description: |
+        Any errors from the **service worker** console (click "service worker" on the extension card) or the page console (right-click → Inspect).
+        Screenshots help too. You can paste images directly here.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I'm using the [latest release](https://github.com/kodercrish/mindful-gate/releases/latest)
+          required: true
+        - label: I searched [existing issues](https://github.com/kodercrish/mindful-gate/issues) and this isn't a duplicate
+          required: true

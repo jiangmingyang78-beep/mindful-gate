@@ -236,11 +236,11 @@ src/
 
 Issues and pull requests are welcome! Ideas, bug reports and new reflection questions are all useful.
 
-1. Fork the repo and create a branch: `git checkout -b my-change`
-2. Make your change and test it via **Load unpacked**
-3. Open a pull request describing what changed and why
+- 💬 **Easiest start:** [suggest a reflection question](https://github.com/kodercrish/mindful-gate/issues/new?template=reflection_question.yml)
+- 🐛 [Report a bug](https://github.com/kodercrish/mindful-gate/issues/new?template=bug_report.yml) · 💡 [Request a feature](https://github.com/kodercrish/mindful-gate/issues/new?template=feature_request.yml)
+- 🛠️ Want to code? Read the **[contributing guide](CONTRIBUTING.md)** and check issues labeled [`good first issue`](https://github.com/kodercrish/mindful-gate/labels/good%20first%20issue)
 
-Please keep the project dependency-free and the data local.
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Found a security problem? See [SECURITY.md](SECURITY.md) and report it privately.
 
 ## 📄 License
 

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📦 Installation help
+    url: https://github.com/kodercrish/mindful-gate#-installation
+    about: Step-by-step setup for Chrome and Brave, plus common fixes in the FAQ.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/kodercrish/mindful-gate/security/advisories/new
+    about: Please report security problems privately, not as a public issue.
