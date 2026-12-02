@@ -19,7 +19,8 @@ Report it privately through GitHub instead:
 2. Click **Report a vulnerability**.
 3. Describe the problem, the steps to reproduce it, and its possible impact.
 
-Only the maintainer can see the report. You'll get a reply as soon as possible,
+The report isn't public during review. Access follows [GitHub's security advisory permissions](https://docs.github.com/en/code-security/reference/permissions/repository-security-advisory).
+You'll get a reply as soon as possible,
 usually within a week. Once a fix is released, the advisory can be published
 with credit to you (if you'd like).
 
