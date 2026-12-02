@@ -106,6 +106,7 @@ Firefox and Safari are **not** supported.
 2. The **settings page opens automatically** on first install. You can always reopen it from the popup's **Settings** button.
 3. **Set your change delay first.** While no sites are listed, every change applies instantly. Once you add a site, loosening the rules has to wait.
 4. Add your first site, e.g. `youtube.com` with a 10-minute wait and 30 minutes of access.
+   You can paste a full URL: `https://www.youtube.com/watch?v=abc` is saved as `youtube.com`. The rule covers `youtube.com` and its subdomains, such as `m.youtube.com`, not just the pasted page.
 
 **Optional:** to make it work in private windows too, open the extension's **Details** and enable **Allow in Incognito** (Brave: **Allow in Private**).
 
