@@ -61,7 +61,7 @@ body:
     id: extension-version
     attributes:
       label: Mindful Gate version
-      description: Shown on the extension's card at `chrome://extensions`.
+      description: Find it on the Mindful Gate card on your browser's extensions page (`chrome://extensions`, `brave://extensions`, or `edge://extensions`).
       placeholder: "1.0.0"
     validations:
       required: true
