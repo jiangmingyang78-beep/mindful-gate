@@ -109,10 +109,19 @@ A multiple-choice question, optionally with follow-ups:
   instead of hard-coded colours.
 - Keep pure logic (no `chrome.*` calls) in `src/lib/` so it stays easy to test.
 
+## Running tests
+
+With Node.js 24, run from the repository root:
+
+```sh
+node --test tests/
+```
+
+The settings-rule tests use Node's built-in runner and need no npm dependencies.
+
 ## Testing your change
 
-There's no automated test suite yet (contributions welcome!). Before opening a
-PR, please check the parts your change touches in **Chrome or Brave**:
+Before opening a PR, also check the parts your change touches in **Chrome or Brave**:
 
 - [ ] Opening a listed site shows the wait page; other sites load normally
 - [ ] The countdown pauses when you switch tabs or windows
