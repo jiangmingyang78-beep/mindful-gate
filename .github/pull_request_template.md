@@ -15,7 +15,7 @@
 Browser(s): <!-- e.g. Chrome 131, Brave 1.73 -->
 
 - [ ] Loaded the extension unpacked and reloaded it after my changes
-- [ ] Checked the parts this change touches (see the testing list in [CONTRIBUTING.md](../CONTRIBUTING.md#testing-your-change))
+- [ ] Checked the parts this change touches (see the testing list in [CONTRIBUTING.md](https://github.com/kodercrish/mindful-gate/blob/main/CONTRIBUTING.md#testing-your-change))
 - [ ] No errors in the service worker or page consoles
 - [ ] Checked light and dark mode (if the UI changed)
 
