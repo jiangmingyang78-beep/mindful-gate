@@ -43,8 +43,8 @@ Found a security problem? Please **don't** open a public issue. See [SECURITY.md
 - **Active timers:** `await chrome.alarms.getAll()`
 - **Start fresh:** `await chrome.storage.local.clear()`, then reload the extension.
 
-> 💡 While testing, set the **change delay** to something small like `0.05` hours
-> (3 minutes), and use 1-minute wait/unlock times, so you aren't stuck waiting.
+> 💡 On a fresh test profile, set the **change delay** to `0.25` hours (15 minutes)
+> before adding sites. Use 1-minute wait and unlock times.
 
 ## How the code is organised
 
