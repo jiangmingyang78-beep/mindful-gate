@@ -7,6 +7,7 @@ body:
     attributes:
       value: |
         The wait page asks a few questions to help you pause before opening a distracting site.
+        Before suggesting a question, check the [existing question bank](https://github.com/kodercrish/mindful-gate/blob/main/src/lib/questions.js) for similar prompts.
         Good questions are **short, kind, and point toward an action**. For example:
         - *"What could you do in the next 10 minutes instead?"*
         - *"Will this matter to you tomorrow? Why or why not?"*
