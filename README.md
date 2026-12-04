@@ -135,7 +135,7 @@ Firefox and Safari are **not** supported.
 
 ## 🛡️ Privacy & permissions
 
-**Everything stays on your device.** Mindful Gate has no servers, no analytics and no network requests. Your settings, unlock times and reflection answers live in the browser's local extension storage. Reflection history is automatically trimmed to the last 30 days, and you can clear it anytime from Settings.
+**Everything stays on your device.** Mindful Gate has no servers, no analytics and no network requests. Your settings, unlock times and reflection answers live in the browser's local extension storage. When a new event is recorded for a listed site, Mindful Gate removes reflection history entries older than 30 days and keeps up to the 1,000 most recent entries. You can clear this history anytime from Settings.
 
 | Permission | Why it's needed |
 | --- | --- |
