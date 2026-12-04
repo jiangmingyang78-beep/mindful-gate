@@ -24,9 +24,9 @@ Found a security problem? Please **don't** open a public issue. See [SECURITY.md
 
 ## Development setup
 
-1. Fork the repo on GitHub, then clone your fork:
+1. Fork the repo on GitHub. Replace `YOUR_GITHUB_USERNAME` with your GitHub username, then clone your fork:
    ```bash
-   git clone https://github.com/<your-username>/mindful-gate.git
+   git clone https://github.com/YOUR_GITHUB_USERNAME/mindful-gate.git
    cd mindful-gate
    ```
 2. Open `chrome://extensions` (or `brave://extensions`), enable **Developer mode**,
